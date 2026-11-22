@@ -1,0 +1,29 @@
+{
+  "name": "oto-yikama-canli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Etkileşimli canlı yayın demosu: izleyici olaylarıyla oynanan oto yıkama oyunu.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n sahne,kopru -c green,cyan \"vite\" \"tsx watch server/index.ts --provider mock\"",
+    "dev:tiktok": "concurrently -k -n sahne,kopru -c green,cyan \"vite\" \"tsx server/index.ts --provider tiktok\"",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/ws": "^8.18.2",
+    "concurrently": "^10.0.7",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  },
+  "dependencies": {
+    "ws": "^8.23.0"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

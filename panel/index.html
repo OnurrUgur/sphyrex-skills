@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontrol paneli · Oto Yıkama</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Kontrol paneli</h1>
+        <span id="status" class="status off">köprü bağlı değil</span>
+      </header>
+      <p class="note">Sahte olay üretir. Sahne: <a href="/" target="_blank">localhost:5173</a>. Her şey bu bilgisayarda kalır.</p>
+
+      <section>
+        <h2>İzleyici</h2>
+        <div class="grid">
+          <button data-cmd='{"name":"comment","text":"yıka"}' class="g">Yorum: yıka</button>
+          <button data-cmd='{"name":"likes","count":50}' class="b">Beğeni ×50</button>
+          <button data-cmd='{"name":"follow"}' class="c">Takip</button>
+          <button data-cmd='{"name":"share"}'>Paylaş</button>
+        </div>
+        <form id="say">
+          <input id="sayName" placeholder="ad (boşsa rastgele)" maxlength="32" />
+          <input id="sayText" placeholder="yorum" value="yıka" maxlength="120" />
+          <button type="submit">Gönder</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Hediye</h2>
+        <div class="grid">
+          <button data-cmd='{"name":"gift","giftName":"Gül","coins":1,"count":1}' class="r">Gül (1)</button>
+          <button data-cmd='{"name":"gift","giftName":"Gül","coins":1,"count":5}' class="r">Gül ×5</button>
+          <button data-cmd='{"name":"gift","giftName":"Donut","coins":30,"count":1}' class="r">Kova çamur (30)</button>
+          <button data-cmd='{"name":"gift","giftName":"Galaksi","coins":1000,"count":1}' class="y">Altın yıkama (1000)</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>Kalabalık simülasyonu</h2>
+        <div class="grid two">
+          <button data-cmd='{"name":"crowd","on":true}' class="g">Başlat</button>
+          <button data-cmd='{"name":"crowd","on":false}'>Durdur</button>
+        </div>
+        <p class="note" id="crowdState">kapalı</p>
+      </section>
+    </main>
+    <script type="module" src="/panel/panel.ts"></script>
+  </body>
+</html>

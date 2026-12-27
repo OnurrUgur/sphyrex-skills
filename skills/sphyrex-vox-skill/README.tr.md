@@ -43,8 +43,9 @@ Videoyu tamamen yapay zekâ video araçlarına bırakmak 3 büyük sorun çıkar
 ## Adım 1 · Motoru Kurun
 
 ```bash
-git clone https://github.com/OnurrUgur/sphyrex-vox-skill.git
-cd sphyrex-vox-skill
+git clone https://github.com/OnurrUgur/sphyrex-skills.git
+cd sphyrex-skills/skills/sphyrex-vox-skill
+python3 -m venv .venv && source .venv/bin/activate
 pip install -e .
 ```
 
@@ -62,12 +63,12 @@ python3 -m unittest discover -s tests -v
 
 ### Tek Komutla Kurulum (`skills.sh` CLI — Tüm Ajanlar)
 ```bash
-npx skills add OnurrUgur/sphyrex-vox-skill
+npx skills add OnurrUgur/sphyrex-skills --skill sphyrex-vox-skill
 ```
-*(Skill tanımını ekledikten sonra `python3 -m vox_kit` motoru için Adım 1'deki `pip install -e .` kurulumunu da çalıştırın.)*
+*(Bu komut motor dahil bütün skill klasörünü kopyalar. `python3 -m vox_kit` için kurulan klasörün içinde, sanal ortamda `pip install -e .` komutunu da çalıştırın.)*
 
 ### Veya Klonladığınız Klasörden Elle Bağlayın
-Klonladığınız `sphyrex-vox-skill` klasörünün içinde kullandığınız araca göre ilgili komutu çalıştırın:
+`sphyrex-skills/skills/sphyrex-vox-skill` klasörünün içinde kullandığınız araca göre ilgili komutu çalıştırın:
 
 ### Claude Code
 ```bash

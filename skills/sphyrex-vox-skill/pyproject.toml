@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sphyrex-vox-skill"
-version = "0.1.0"
+version = "0.1.1"
 description = "Reusable Hybrid Vox x Engraving editorial video rendering engine (9:16 & 16:9)"
 readme = "SKILL.md"
 license = { file = "LICENSE" }

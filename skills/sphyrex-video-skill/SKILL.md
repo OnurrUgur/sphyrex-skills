@@ -4,8 +4,8 @@ description: Turn your own voice recording into a finished 9:16 Shorts/Reels or 
 license: MIT
 metadata:
   author: Sphyrex
-  homepage: https://github.com/OnurrUgur/sphyrex-video-skill
-  version: "0.1.0"
+  homepage: https://github.com/OnurrUgur/sphyrex-skills/tree/main/skills/sphyrex-video-skill
+  version: "0.1.1"
 ---
 
 # Sphyrex Video Skill

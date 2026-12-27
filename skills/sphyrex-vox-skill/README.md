@@ -43,8 +43,9 @@ Pure AI video generators corrupt text, hallucinate country borders, and stutter 
 ## Step 1 · Install the Engine
 
 ```bash
-git clone https://github.com/OnurrUgur/sphyrex-vox-skill.git
-cd sphyrex-vox-skill
+git clone https://github.com/OnurrUgur/sphyrex-skills.git
+cd sphyrex-skills/skills/sphyrex-vox-skill
+python3 -m venv .venv && source .venv/bin/activate
 pip install -e .
 ```
 
@@ -62,12 +63,12 @@ python3 -m unittest discover -s tests -v
 
 ### Quick Install (`skills.sh` CLI — All Agents)
 ```bash
-npx skills add OnurrUgur/sphyrex-vox-skill
+npx skills add OnurrUgur/sphyrex-skills --skill sphyrex-vox-skill
 ```
-*(After installing the skill manifest, still run `pip install -e .` from Step 1 so `python3 -m vox_kit` is available in your Python environment.)*
+*(This copies the whole skill, engine included. Still run `pip install -e .` inside the installed skill folder, in a virtual environment, so `python3 -m vox_kit` works.)*
 
 ### Or Link Manually From Your Cloned Repo
-Run the command for your tool inside the cloned `sphyrex-vox-skill` directory:
+Run the command for your tool inside `sphyrex-skills/skills/sphyrex-vox-skill`:
 
 ### Claude Code
 ```bash

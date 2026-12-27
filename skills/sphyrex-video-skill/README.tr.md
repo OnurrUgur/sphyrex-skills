@@ -30,7 +30,15 @@ Node 20+, ffmpeg, numpy'li Python 3, [whisper.cpp](https://github.com/ggml-org/w
 ## Kurulum
 
 ```bash
-git clone https://github.com/OnurrUgur/sphyrex-video-skill ~/.claude/skills/sphyrex-video-skill
+npx skills add OnurrUgur/sphyrex-skills --skill sphyrex-video-skill --global
+```
+
+Komut hangi ajana kurulacağını sorar (Claude Code, Codex, Antigravity). Elle kurmak istersen:
+
+```bash
+git clone https://github.com/OnurrUgur/sphyrex-skills
+mkdir -p ~/.claude/skills
+cp -R sphyrex-skills/skills/sphyrex-video-skill ~/.claude/skills/
 ```
 
 (Codex CLI: `~/.codex/skills/`, Antigravity: `~/.agents/skills/`.)

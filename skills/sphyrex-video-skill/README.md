@@ -31,7 +31,15 @@ such as `ggml-large-v3-turbo.bin`.
 ## Install
 
 ```bash
-git clone https://github.com/OnurrUgur/sphyrex-video-skill ~/.claude/skills/sphyrex-video-skill
+npx skills add OnurrUgur/sphyrex-skills --skill sphyrex-video-skill --global
+```
+
+It asks which agent to install to (Claude Code, Codex, Antigravity). To install by hand:
+
+```bash
+git clone https://github.com/OnurrUgur/sphyrex-skills
+mkdir -p ~/.claude/skills
+cp -R sphyrex-skills/skills/sphyrex-video-skill ~/.claude/skills/
 ```
 
 (Codex CLI: `~/.codex/skills/`, Antigravity: `~/.agents/skills/`.)

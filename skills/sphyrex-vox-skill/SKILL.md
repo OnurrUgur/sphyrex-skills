@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: Sphyrex
   homepage: https://xsphyrex.com/en/guides/vox-documentary-skill
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Sphyrex Vox Skill (Hybrid Vox × Engraving v6)
@@ -14,6 +14,17 @@ metadata:
 
 You are producing a **Vox-style editorial collage documentary** using the `vox_kit` Python engine.
 Your job is to keep **70–80% of the video deterministic in code** (maps, typography, numbers, torn receipts, red stamps, charts, subtitles, SFX) so text and geography are **100% accurate**, and optionally slot **20–30% zero-text AI hero clips** (24 FPS) for physical tactile moments.
+
+## Setup (Once)
+
+The commands below need the `vox_kit` engine that ships in this skill's folder, plus `ffmpeg`. If `python3 -m vox_kit --help` fails, install it into a virtual environment (Homebrew and recent Linux Pythons refuse a global `pip install`), and keep using that environment's `python3`:
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e "<this skill's folder>"
+```
+
+Paths such as `examples/` and `references/` are relative to this skill's folder.
 
 ## Hard Rules (Never Violate)
 
